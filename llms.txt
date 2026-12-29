@@ -5,13 +5,44 @@
 ## Các trang chính
 - [Trang chủ](https://iamtee999-sketch.github.io/qt/index.html): Tổng quan giải pháp trạm quan trắc tự động, danh mục sản phẩm và thương hiệu phân phối.
 - [Giới thiệu](https://iamtee999-sketch.github.io/qt/gioi-thieu.html): Hồ sơ doanh nghiệp, quy trình triển khai dự án 5 bước và mạng lưới văn phòng toàn quốc.
-- [Danh mục sản phẩm](https://iamtee999-sketch.github.io/qt/san-pham.html): 28 thiết bị quan trắc tiêu biểu thuộc 7 nhóm ứng dụng (Trạm quan trắc, Chất lượng nước, Khí thải & Khí tượng, Lưu lượng, Đo mức, Lấy mẫu & Datalogger, Phòng thí nghiệm).
-- [Giải pháp trạm quan trắc](https://iamtee999-sketch.github.io/qt/giai-phap.html): Cấu hình và yêu cầu kỹ thuật theo Thông tư 10/2021/TT-BTNMT, Thông tư 17/2021/TT-BTNMT và Nghị định 53/2024/NĐ-CP.
+- [Danh mục sản phẩm](https://iamtee999-sketch.github.io/qt/san-pham.html): 28 thiết bị quan trắc tiêu biểu thuộc 7 nhóm ứng dụng, có lọc, tìm kiếm và so sánh song song.
+- [Giải pháp trạm quan trắc](https://iamtee999-sketch.github.io/qt/giai-phap.html): Cấu hình theo TT 10/2021, TT 17/2021, NĐ 53/2024 và công cụ chọn thiết bị theo chỉ tiêu.
+- [Dự án & Ứng dụng theo ngành](https://iamtee999-sketch.github.io/qt/du-an.html): 6 cấu hình chuẩn hóa cho KCN, dệt nhuộm, KDC, nhiệt điện CEMS, nước ngầm và thủy văn.
 - [Kiến thức & Pháp luật](https://iamtee999-sketch.github.io/qt/tin-tuc.html): Bài viết chuyên đề hướng dẫn quy chuẩn kỹ thuật, chọn cảm biến và bảo trì hiệu chuẩn trạm.
-- [Liên hệ & Báo giá](https://iamtee999-sketch.github.io/qt/lien-he.html): Hotline 028 7772 7979, tư vấn kỹ thuật 0945 293 292, email sales@envimart.vn và địa chỉ văn phòng tại TP.HCM, Hà Nội, Đà Nẵng.
-- [Chính sách bảo hành & Giao nhận](https://iamtee999-sketch.github.io/qt/chinh-sach-bao-hanh.html): Quy định bảo hành chính hãng, đổi trả, vận chuyển kèm CO/CQ và thanh toán B2B.
-- [Bảo mật thông tin & Điều khoản](https://iamtee999-sketch.github.io/qt/chinh-sach-bao-mat.html): Cam kết bảo vệ dữ liệu khách hàng và điều khoản tham khảo thông số.
-- [Sơ đồ trang HTML](https://iamtee999-sketch.github.io/qt/so-do-trang.html): Liên kết trực tiếp toàn bộ trang, 7 danh mục và 28 thiết bị.
+- [Liên hệ & Báo giá](https://iamtee999-sketch.github.io/qt/lien-he.html): Hotline 028 7772 7979, Zalo kỹ thuật 0945 293 292, email sales@envimart.vn và bản đồ 4 văn phòng.
+- [Chính sách bảo hành & Giao nhận](https://iamtee999-sketch.github.io/qt/chinh-sach-bao-hanh.html)
+- [Bảo mật thông tin & Điều khoản](https://iamtee999-sketch.github.io/qt/chinh-sach-bao-mat.html)
+- [Sơ đồ trang HTML](https://iamtee999-sketch.github.io/qt/so-do-trang.html)
+
+## 28 trang sản phẩm tĩnh độc lập
+- [Trạm quan trắc nước thải Khu công nghiệp](https://iamtee999-sketch.github.io/qt/sp/tram-quan-trac-nuoc-thai-kcn-wtw.html) — WTW / Xylem Analytics (Đức)
+- [Trạm quan trắc nước thải Khu dân cư](https://iamtee999-sketch.github.io/qt/sp/tram-quan-trac-nuoc-thai-kdc-wtw.html) — WTW / Xylem Analytics (Đức)
+- [Hệ thống phân tích khí thải tự động CEMS ENDA 5000](https://iamtee999-sketch.github.io/qt/sp/he-thong-phan-tich-khi-thai-cems-enda-5000.html) — HORIBA (Nhật Bản)
+- [Trạm quan trắc nước ngầm theo Thông tư 17/2021/TT-BTNMT](https://iamtee999-sketch.github.io/qt/sp/tram-quan-trac-nuoc-ngam-tt17.html) — ENVIMART (Tích hợp EU / G7)
+- [Đầu đo quang phổ đa chỉ tiêu spectro::lyser V3 cho nước mặt](https://iamtee999-sketch.github.io/qt/sp/dau-do-quang-pho-da-chi-tieu-spectro-lyser-v3.html) — S::CAN (Áo)
+- [Đầu dò TSS online chống ăn mòn ViSolid 700 IQ SW](https://iamtee999-sketch.github.io/qt/sp/dau-do-tss-online-visolid-700-iq-sw-wtw.html) — WTW / Xylem Analytics (Đức)
+- [Thiết bị đo pH online gắn trên đường ống pHix Compact](https://iamtee999-sketch.github.io/qt/sp/thiet-bi-do-ph-online-mjk-phix-compact.html) — MJK / Xylem Analytics (Đan Mạch)
+- [Thiết bị quan trắc TSS online nước thải AQUAS SMR12](https://iamtee999-sketch.github.io/qt/sp/thiet-bi-quan-trac-tss-online-aquas-smr12.html) — AQUAS (Đài Loan)
+- [Module Xenon đo độ màu online UV300 Horiba/Tethys](https://iamtee999-sketch.github.io/qt/sp/module-xenon-do-do-mau-online-uv300-horiba-tethys.html) — HORIBA / Tethys (Pháp)
+- [Đầu đo đa chỉ tiêu MPS-D8 SEBA (8 cảm biến / 13 thông số)](https://iamtee999-sketch.github.io/qt/sp/dau-do-da-chi-tieu-seba-mps-d8.html) — SEBA Hydrometrie (Đức)
+- [Thiết bị đo khí thải dạng cầm tay ENERAC 700 AV](https://iamtee999-sketch.github.io/qt/sp/thiet-bi-do-khi-thai-cam-tay-enerac-700-av.html) — ENERAC (Mỹ)
+- [Gầu đo mưa RG600M hãng Global Water](https://iamtee999-sketch.github.io/qt/sp/gau-do-mua-rg600m-global-water.html) — Global Water (GWI) (Mỹ)
+- [Đồng hồ đo nhiệt độ, độ ẩm Proskit NT-312](https://iamtee999-sketch.github.io/qt/sp/dong-ho-do-nhiet-do-do-am-proskit-nt-312.html) — PROSKIT (Trung Quốc)
+- [Đồng hồ điện từ đo lưu lượng nước MJK MagFlux 7200 DN200](https://iamtee999-sketch.github.io/qt/sp/dong-ho-dien-tu-do-luu-luong-mjk-magflux-7200-dn200.html) — MJK / Xylem Analytics (Đan Mạch)
+- [Đồng hồ điện từ DN100 Endress+Hauser Promag L 800](https://iamtee999-sketch.github.io/qt/sp/dong-ho-dien-tu-endress-hauser-promag-l-800-dn100.html) — Endress+Hauser (Thụy Sĩ)
+- [Thiết bị đo lưu lượng kênh hở MJK Flow Converter 713](https://iamtee999-sketch.github.io/qt/sp/thiet-bi-do-luu-luong-kenh-ho-mjk-flow-converter-713.html) — MJK / Xylem Analytics (Đan Mạch)
+- [Đầu dò mực nước, nhiệt độ SEBA DST 22 (±0.05%)](https://iamtee999-sketch.github.io/qt/sp/dau-do-muc-nuoc-nhiet-do-seba-dst-22.html) — SEBA Hydrometrie (Đức)
+- [Thiết bị đo mức dạng siêu âm MJK Shuttle 15 mét](https://iamtee999-sketch.github.io/qt/sp/thiet-bi-do-muc-sieu-am-mjk-shuttle-15m.html) — MJK / Xylem Analytics (Đan Mạch)
+- [Đầu dò mức nước dạng áp suất MJK Expert 1400 (100 m)](https://iamtee999-sketch.github.io/qt/sp/dau-do-muc-nuoc-ap-suat-mjk-expert-1400.html) — MJK / Xylem Analytics (Đan Mạch)
+- [Thiết bị đo mực nước giếng ngầm AQUAS SMR02 (100 m)](https://iamtee999-sketch.github.io/qt/sp/thiet-bi-do-muc-nuoc-gieng-ngam-aquas-smr02-100.html) — AQUAS (Đài Loan)
+- [Máy lấy mẫu nước thải tự động MAXX SP5B](https://iamtee999-sketch.github.io/qt/sp/may-lay-mau-nuoc-thai-tu-dong-maxx-sp5b.html) — MAXX (Đức)
+- [Máy lấy mẫu nước thải tự động Liquistation CSF28](https://iamtee999-sketch.github.io/qt/sp/may-lay-mau-nuoc-thai-tu-dong-endress-hauser-csf28.html) — Endress+Hauser (Thụy Sĩ)
+- [Datalogger lưu trữ và truyền nhận dữ liệu Advantech ADAM-3600](https://iamtee999-sketch.github.io/qt/sp/datalogger-advantech-adam-3600.html) — Advantech (Đài Loan)
+- [ENVIDATA-2101 Datalogger truyền nhận dữ liệu quan trắc](https://iamtee999-sketch.github.io/qt/sp/datalogger-quan-trac-envidata-2101.html) — Inventia (Ba Lan)
+- [Máy quang phổ đo chất lượng nước đa chỉ tiêu photoLab 7600 UV-VIS](https://iamtee999-sketch.github.io/qt/sp/may-quang-pho-photolab-7600-uv-vis-wtw.html) — WTW / Xylem Analytics (Đức)
+- [Máy đo chất lượng nước đa chỉ tiêu photoLab 7100 VIS](https://iamtee999-sketch.github.io/qt/sp/may-do-chat-luong-nuoc-photolab-7100-vis-wtw.html) — WTW / Xylem Analytics (Đức)
+- [Máy đo pH, độ đục cầm tay pHotoFlex Turb](https://iamtee999-sketch.github.io/qt/sp/may-do-ph-do-duc-cam-tay-photoflex-turb-wtw.html) — WTW / Xylem Analytics (Đức)
+- [Máy đo pH / ORP cầm tay WTW ProfiLine pH 3110](https://iamtee999-sketch.github.io/qt/sp/may-do-ph-orp-cam-tay-wtw-profiline-ph-3110.html) — WTW / Xylem Analytics (Đức)
 
 ## Sitemap & Crawler
 - XML Sitemap: https://iamtee999-sketch.github.io/qt/sitemap.xml

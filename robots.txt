@@ -3,12 +3,14 @@
 
 User-agent: *
 Allow: /
+Allow: /sp/
 Allow: /assets/img/
 Allow: /assets/css/
 Allow: /assets/js/
 
-# Tránh lập chỉ mục trang lỗi và các URL tìm kiếm/lọc trùng lặp
+# Tránh lập chỉ mục trang lỗi, trang chuyển hướng cũ và các URL tìm kiếm/lọc trùng lặp
 Disallow: /404.html
+Disallow: /chi-tiet-san-pham.html
 Disallow: /*?q=
 Disallow: /*?brand=
 Disallow: /*&q=
