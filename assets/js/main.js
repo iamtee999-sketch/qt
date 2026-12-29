@@ -258,8 +258,8 @@
     // Update page SEO title, canonical, Open Graph & Twitter tags dynamically
     const pageTitle = `${product.name} (${product.model}) | ENVIMART`;
     const pageDesc = `${product.name} - ${product.brand} (${product.origin}). ${product.summary}`;
-    const absUrl = `https://envimart.vn/chi-tiet-san-pham.html?slug=${encodeURIComponent(product.slug)}`;
-    const absImg = `https://envimart.vn/${product.image}`;
+    const absUrl = `https://iamtee999-sketch.github.io/qt/chi-tiet-san-pham.html?slug=${encodeURIComponent(product.slug)}`;
+    const absImg = `https://iamtee999-sketch.github.io/qt/${product.image}`;
 
     document.title = pageTitle;
     const setMeta = (selector, val) => {

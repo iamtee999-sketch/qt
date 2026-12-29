@@ -3,17 +3,17 @@
 > Công ty Cổ phần Thương mại và Dịch vụ Envimart (ENVIMART JSC, MST: 0315273924) cung cấp thiết bị đo lường ngành nước, khí thải, thiết bị phòng thí nghiệm và giải pháp trạm quan trắc môi trường tự động tại Việt Nam.
 
 ## Các trang chính
-- [Trang chủ](https://envimart.vn/index.html): Tổng quan giải pháp trạm quan trắc tự động, danh mục sản phẩm và thương hiệu phân phối.
-- [Giới thiệu](https://envimart.vn/gioi-thieu.html): Hồ sơ doanh nghiệp, quy trình triển khai dự án 5 bước và mạng lưới văn phòng toàn quốc.
-- [Danh mục sản phẩm](https://envimart.vn/san-pham.html): 28 thiết bị quan trắc tiêu biểu thuộc 7 nhóm ứng dụng (Trạm quan trắc, Chất lượng nước, Khí thải & Khí tượng, Lưu lượng, Đo mức, Lấy mẫu & Datalogger, Phòng thí nghiệm).
-- [Giải pháp trạm quan trắc](https://envimart.vn/giai-phap.html): Cấu hình và yêu cầu kỹ thuật theo Thông tư 10/2021/TT-BTNMT, Thông tư 17/2021/TT-BTNMT và Nghị định 53/2024/NĐ-CP.
-- [Kiến thức & Pháp luật](https://envimart.vn/tin-tuc.html): Bài viết chuyên đề hướng dẫn quy chuẩn kỹ thuật, chọn cảm biến và bảo trì hiệu chuẩn trạm.
-- [Liên hệ & Báo giá](https://envimart.vn/lien-he.html): Hotline 028 7772 7979, tư vấn kỹ thuật 0945 293 292, email sales@envimart.vn và địa chỉ văn phòng tại TP.HCM, Hà Nội, Đà Nẵng.
-- [Chính sách bảo hành & Giao nhận](https://envimart.vn/chinh-sach-bao-hanh.html): Quy định bảo hành chính hãng, đổi trả, vận chuyển kèm CO/CQ và thanh toán B2B.
-- [Bảo mật thông tin & Điều khoản](https://envimart.vn/chinh-sach-bao-mat.html): Cam kết bảo vệ dữ liệu khách hàng và điều khoản tham khảo thông số.
-- [Sơ đồ trang HTML](https://envimart.vn/so-do-trang.html): Liên kết trực tiếp toàn bộ trang, 7 danh mục và 28 thiết bị.
+- [Trang chủ](https://iamtee999-sketch.github.io/qt/index.html): Tổng quan giải pháp trạm quan trắc tự động, danh mục sản phẩm và thương hiệu phân phối.
+- [Giới thiệu](https://iamtee999-sketch.github.io/qt/gioi-thieu.html): Hồ sơ doanh nghiệp, quy trình triển khai dự án 5 bước và mạng lưới văn phòng toàn quốc.
+- [Danh mục sản phẩm](https://iamtee999-sketch.github.io/qt/san-pham.html): 28 thiết bị quan trắc tiêu biểu thuộc 7 nhóm ứng dụng (Trạm quan trắc, Chất lượng nước, Khí thải & Khí tượng, Lưu lượng, Đo mức, Lấy mẫu & Datalogger, Phòng thí nghiệm).
+- [Giải pháp trạm quan trắc](https://iamtee999-sketch.github.io/qt/giai-phap.html): Cấu hình và yêu cầu kỹ thuật theo Thông tư 10/2021/TT-BTNMT, Thông tư 17/2021/TT-BTNMT và Nghị định 53/2024/NĐ-CP.
+- [Kiến thức & Pháp luật](https://iamtee999-sketch.github.io/qt/tin-tuc.html): Bài viết chuyên đề hướng dẫn quy chuẩn kỹ thuật, chọn cảm biến và bảo trì hiệu chuẩn trạm.
+- [Liên hệ & Báo giá](https://iamtee999-sketch.github.io/qt/lien-he.html): Hotline 028 7772 7979, tư vấn kỹ thuật 0945 293 292, email sales@envimart.vn và địa chỉ văn phòng tại TP.HCM, Hà Nội, Đà Nẵng.
+- [Chính sách bảo hành & Giao nhận](https://iamtee999-sketch.github.io/qt/chinh-sach-bao-hanh.html): Quy định bảo hành chính hãng, đổi trả, vận chuyển kèm CO/CQ và thanh toán B2B.
+- [Bảo mật thông tin & Điều khoản](https://iamtee999-sketch.github.io/qt/chinh-sach-bao-mat.html): Cam kết bảo vệ dữ liệu khách hàng và điều khoản tham khảo thông số.
+- [Sơ đồ trang HTML](https://iamtee999-sketch.github.io/qt/so-do-trang.html): Liên kết trực tiếp toàn bộ trang, 7 danh mục và 28 thiết bị.
 
 ## Sitemap & Crawler
-- XML Sitemap: https://envimart.vn/sitemap.xml
-- Image Sitemap: https://envimart.vn/sitemap-images.xml
-- Robots: https://envimart.vn/robots.txt
+- XML Sitemap: https://iamtee999-sketch.github.io/qt/sitemap.xml
+- Image Sitemap: https://iamtee999-sketch.github.io/qt/sitemap-images.xml
+- Robots: https://iamtee999-sketch.github.io/qt/robots.txt
