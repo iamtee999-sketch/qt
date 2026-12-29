@@ -1,0 +1,13 @@
+/* TEAM */
+Company: Cong ty Co phan Thuong mai va Dich vu Envimart (ENVIMART JSC)
+Tax ID: 0315273924
+Site: https://envimart.vn
+Contact: sales [at] envimart.vn
+Phone: +84 28 7772 7979
+Location: Ho Chi Minh City, Da Nang, Ha Noi, Vietnam
+
+/* SITE */
+Last update: 2026/12/29
+Language: Vietnamese (vi-VN)
+Standards: HTML5, CSS3, ES6, Schema.org JSON-LD, Open Graph, Twitter Card, Sitemap XML
+Components: Static multi-page architecture (no build step required)

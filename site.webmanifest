@@ -1,0 +1,17 @@
+{
+  "name": "ENVIMART — Thiết Bị & Trạm Quan Trắc Môi Trường",
+  "short_name": "ENVIMART",
+  "description": "Cung cấp thiết bị đo lường ngành nước, khí thải và trạm quan trắc môi trường tự động theo quy chuẩn Việt Nam.",
+  "lang": "vi-VN",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0E6245",
+  "icons": [
+    {
+      "src": "assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

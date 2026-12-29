@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none">
+  <rect width="480" height="360" fill="#F6F8F7"/>
+  <path d="M120 82c42 0 42 54 84 54h14" stroke="#42514A" stroke-width="4" stroke-linecap="round"/>
+  <rect x="218" y="76" width="44" height="176" rx="18" fill="#FFFFFF" stroke="#111A16" stroke-width="2"/>
+  <rect x="226" y="96" width="28" height="10" rx="2" fill="#0E6245"/>
+  <line x1="218" y1="214" x2="262" y2="214" stroke="#0E6245" stroke-width="1.5"/>
+  <circle cx="240" cy="232" r="6" fill="#ECF6F1" stroke="#0E6245" stroke-width="1.5"/>
+  <path d="M90 264c24-8 48 8 72 0s48 8 72 0 48 8 72 0 48 8 72 0" stroke="#0E6245" stroke-width="2" stroke-linecap="round"/>
+  <text x="240" y="302" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#111A16">SEBA DST 22 · Ø22 mm</text>
+  <text x="240" y="322" text-anchor="middle" font-family="monospace" font-size="11" fill="#0E6245">±0.05% · TT 17/2021 (≤1 cm) · Modbus RS485 · IP68</text>
+</svg>

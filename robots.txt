@@ -1,0 +1,33 @@
+# robots.txt — ENVIMART Static Website
+# Lưu ý: Nếu triển khai lên tên miền riêng khác envimart.vn, cập nhật 2 dòng Sitemap bên dưới.
+
+User-agent: *
+Allow: /
+Allow: /assets/img/
+Allow: /assets/css/
+Allow: /assets/js/
+
+# Tránh lập chỉ mục trang lỗi và các URL tìm kiếm/lọc trùng lặp
+Disallow: /404.html
+Disallow: /*?q=
+Disallow: /*?brand=
+Disallow: /*&q=
+Disallow: /*&brand=
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /assets/img/
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Coccocbot-Web
+Allow: /
+
+User-agent: Coccocbot-Image
+Allow: /assets/img/
+
+Sitemap: https://envimart.vn/sitemap.xml
+Sitemap: https://envimart.vn/sitemap-images.xml
